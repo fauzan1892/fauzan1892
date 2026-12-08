@@ -118,15 +118,15 @@ Here's a summary of my recent **`coding`** activities:
 <!--START_SECTION:waka-->
 
 ```txt
-From: 09 March 2023 - To: 05 December 2026
+From: 09 March 2023 - To: 07 December 2026
 
-Total Time: 3,374 hrs 23 mins
+Total Time: 3,374 hrs 53 mins
 
-PHP                        2,135 hrs 33 mins     >>>>>>>>>>>>>>>>---------   63.29 %
+PHP                        2,136 hrs 2 mins      >>>>>>>>>>>>>>>>---------   63.29 %
 JavaScript                 351 hrs 6 mins        >>>----------------------   10.40 %
 Blade Template             243 hrs 2 mins        >>-----------------------   07.20 %
 SQL                        116 hrs 1 min         >------------------------   03.44 %
-Markdown                   94 hrs 19 mins        >------------------------   02.80 %
+Markdown                   94 hrs 19 mins        >------------------------   02.79 %
 Vue.js                     90 hrs 44 mins        >------------------------   02.69 %
 TypeScript                 70 hrs 18 mins        >------------------------   02.08 %
 Other                      55 hrs 30 mins        -------------------------   01.64 %
